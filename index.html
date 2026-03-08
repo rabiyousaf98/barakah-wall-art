@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Barakah Wall Art</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f2f2f2;}
+header{background:#0f3d3e;color:white;padding:15px 20px;display:flex;align-items:center;justify-content:center;}
+header img{height:50px;margin-right:15px;border-radius:8px;}
+header h1{margin:0;font-size:24px;}
+header p{margin:0 0 0 10px;font-size:14px;color:#e0e0e0;}
+nav{background:#092b2c;padding:10px;text-align:center;}
+nav button{margin:5px;padding:10px 15px;border:none;background:white;cursor:pointer;border-radius:5px;transition:0.3s;}
+nav button:hover{background:#0f3d3e;color:white;}
+.products{display:flex;flex-wrap:wrap;justify-content:center;padding:20px;}
+.card{background:white;width:230px;margin:10px;padding:15px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);text-align:center;transition:0.3s;position:relative;}
+.card:hover{transform:translateY(-5px);box-shadow:0 8px 20px rgba(0,0,0,0.2);}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:8px;}
+.card .category{position:absolute;top:10px;left:10px;background:#0f3d3e;color:white;padding:3px 7px;border-radius:5px;font-size:12px;}
+.card button{background:#0f3d3e;color:white;border:none;padding:10px;border-radius:5px;cursor:pointer;margin-top:10px;}
+.cart{position:fixed;right:10px;bottom:10px;width:320px;background:white;padding:15px;border-radius:10px;box-shadow:0 0 15px rgba(0,0,0,0.2);}
+.cart h3{text-align:center;}
+.payment{background:#f9f9f9;padding:10px;border-radius:8px;font-size:14px;margin-top:10px;text-align:center;}
+.payment img{height:40px;margin:5px;}
+input{width:95%;padding:8px;margin-top:5px;border-radius:5px;border:1px solid #ccc;}
+footer{background:#0f3d3e;color:white;text-align:center;padding:15px;margin-top:40px;}
+.contact{background:#e6f2f2;padding:10px;border-radius:8px;margin-top:10px;text-align:center;}
+</style>
+</head>
+<body>
+
+<header>
+<img src="images/logo.png" alt="Barakah Wall Art Logo">
+<div>
+<h1>Barakah Wall Art</h1>
+<p>Islamic Calligraphy • Wall Art • Custom Orders</p>
+</div>
+</header>
+
+<nav>
+<button onclick="filter('all')">All</button>
+<button onclick="filter('Islamic Calligraphy')">Islamic Calligraphy</button>
+<button onclick="filter('Wall Art')">Wall Art</button>
+<button onclick="filter('Custom Image Order')">Custom Orders</button>
+<button onclick="openAdminModal()">Admin Login</button>
+</nav>
+
+<div class="products" id="products"></div>
+
+<div class="cart">
+<h3>Cart</h3>
+<div id="cartItems"></div>
+<p>Total: Rs <span id="total">0</span></p>
+
+<div class="payment">
+<b>Payment Methods</b><br>
+<img src="images/jazzcash.png" alt="JazzCash Logo">
+<img src="images/hbl.png" alt="HBL Logo"><br>
+JazzCash (Rabi Yousaf): <b>03016737160</b><br>
+HBL Account (Rabi Yousaf): <b>24287001891603</b><br>
+</div>
+
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="Phone Number">
+<input id="email" placeholder="Email (e.g. rabiyousaf98@gmail.com)">
+<input id="address" placeholder="Address">
+
+<button onclick="order()">Place Order</button>
+
+<div class="contact">
+<b>Contact Me:</b><br>
+<a href="https://wa.me/923120168089" target="_blank">WhatsApp: 03120168089</a><br>
+<a href="mailto:rabiyousaf98@gmail.com">Email: rabiyousaf98@gmail.com</a>
+</div>
+</div>
+
+<footer>
+WhatsApp Orders: 03120168089 | Email: rabiyousaf98@gmail.com
+</footer>
+
+</body>
+</html>
